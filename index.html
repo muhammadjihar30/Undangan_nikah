@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Rian & Sarah</title>
+    <meta name="description" content="Undangan Pernikahan Digital Rian Hidayat & Sarah Amanda. Minggu, 18 Oktober 2026.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cover Screen (Halaman Pembuka) -->
+    <div id="cover-screen" class="cover-screen">
+        <div class="cover-bg"></div>
+        <div class="cover-content">
+            <h3 class="cover-subtitle">WEDDING INVITATION</h3>
+            <h1 class="cover-title">Jihar & Suci</h1>
+            <div class="cover-couple-img">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=500&q=80" alt="Rian & Sarah Cover">
+            </div>
+            <p class="cover-text-dear">Kepada Bapak/Ibu/Saudara/i:</p>
+            <h4 id="guest-name" class="guest-name">Tamu Undangan</h4>
+            <p class="cover-date">Minggu, 18 Oktober 2026</p>
+            <button id="btn-open-invitation" class="btn-open-invitation">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-mail"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Container (Hidden scroll initially until cover is opened) -->
+    <main id="main-content" class="main-content hide-content">
+
+        <!-- Background Music Element -->
+        <audio id="bg-music" loop>
+            <source src="wedding-music.mp3" type="audio/mpeg">
+            Browser Anda tidak mendukung pemutar musik latar.
+        </audio>
+
+        <!-- Floating Music Control -->
+        <button id="music-control" class="music-control spin-disabled" aria-label="Kontrol Musik">
+            <svg id="icon-play" class="icon-audio hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            <svg id="icon-pause" class="icon-audio" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+        </button>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-content reveal">
+                <span class="hero-tagline">THE WEDDING OF</span>
+                <h2 class="hero-couple-name">Jihar & uci</h2>
+                <p class="hero-wedding-date">18 . 10 . 2026</p>
+                <div class="hero-divider">
+                    <span class="line"></span>
+                    <span class="heart">❤</span>
+                    <span class="line"></span>
+                </div>
+                <p class="hero-wedding-quote">"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</p>
+                <span class="hero-quote-source">(QS. Ar-Rum: 21)</span>
+                
+                <div class="scroll-indicator">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <p>Scroll ke Bawah</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mempelai Profile Section -->
+        <section id="mempelai" class="mempelai-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="subtitle">Kami yang Berbahagia</span>
+                    <h2 class="section-title">Kedua Mempelai</h2>
+                    <p class="intro-desc">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i ke acara pernikahan kami:</p>
+                </div>
+
+                <div class="mempelai-grid">
+                    <!-- Mempelai Pria -->
+                    <div class="mempelai-card reveal-left">
+                        <div class="mempelai-img-wrapper">
+                            <img src="c:\Users\muhammad jihar\Pictures\Screenshots\Cuplikan layar 2026-06-14 230933.png" alt="Rian Hidayat" class="mempelai-img">
+                        </div>
+                        <h3 class="mempelai-name">Muhammad Jihar fawaik, S.Kom.</h3>
+                        <p class="parents-info">
+                            Putra sulung dari:<br>
+                            <strong>Bapak H. Nyanjang Sholeh</strong><br>
+                            &<br>
+                            <strong>Ibu Hjh. Aliyah</strong>
+                        </p>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-instagram"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                            @rianhidayat
+                        </a>
+                    </div>
+
+                    <!-- Decorative Divider -->
+                    <div class="mempelai-ampersand reveal">
+                        <span>&</span>
+                    </div>
+
+                    <!-- Mempelai Wanita -->
+                    <div class="mempelai-card reveal-right">
+                        <div class="mempelai-img-wrapper">
+                            <img src="c:\Users\muhammad jihar\Downloads\WhatsApp Image 2026-06-14 at 23.07.04.jpeg" alt="Sarah Amanda" class="mempelai-img">
+                        </div>
+                        <h3 class="mempelai-name">Suci Anggreini, S.E.</h3>
+                        <p class="parents-info">
+                            Putri bungsu dari:<br>
+                            <strong>Bapak H. Gunawan Susanto</strong><br>
+                            &<br>
+                            <strong>Ibu Hjh. Retno Astuti</strong>
+                        </p>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-instagram"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                            @sarahamanda
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Transition Section -->
+        <section id="countdown-banner" class="countdown-section">
+            <div class="countdown-bg"></div>
+            <div class="container reveal">
+                <h3 class="countdown-title">Hari Bahagia Kami Dimulai Dalam:</h3>
+                <div id="timer" class="timer-container">
+                    <div class="timer-box">
+                        <span id="days" class="timer-num">00</span>
+                        <span class="timer-label">Hari</span>
+                    </div>
+                    <div class="timer-box">
+                        <span id="hours" class="timer-num">00</span>
+                        <span class="timer-label">Jam</span>
+                    </div>
+                    <div class="timer-box">
+                        <span id="minutes" class="timer-num">00</span>
+                        <span class="timer-label">Menit</span>
+                    </div>
+                    <div class="timer-box">
+                        <span id="seconds" class="timer-num">00</span>
+                        <span class="timer-label">Detik</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Details Section -->
+        <section id="acara" class="acara-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="subtitle">Waktu dan Lokasi</span>
+                    <h2 class="section-title">Informasi Acara</h2>
+                    <p class="intro-desc">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kami.</p>
+                </div>
+
+                <div class="acara-grid">
+                    <!-- Akad Nikah -->
+                    <div class="acara-card reveal-left">
+                        <div class="acara-icon-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="gold-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3 class="acara-title">Akad Nikah</h3>
+                        <div class="acara-divider"></div>
+                        <div class="acara-detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="item-icon"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                            <p class="acara-text"><strong>Minggu, 18 Oktober 2026</strong></p>
+                        </div>
+                        <div class="acara-detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="item-icon"><circle cx="12" cy="12" r="10"></circle><polyline points="12,6 12,12 16,14"></polyline></svg>
+                            <p class="acara-text">Pukul 08.00 - 10.00 WIB</p>
+                        </div>
+                        <div class="acara-detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="item-icon"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <p class="acara-text">
+                                <strong>Masjid Agung Al-Azhar</strong><br>
+                                Jl. Sisingamangaraja, Selong, Kebayoran Baru, Jakarta Selatan
+                            </p>
+                        </div>
+                        <a href="https://maps.app.goo.gl/QpE2tWj5r1wJ7Hwz6" target="_blank" rel="noopener noreferrer" class="btn-maps">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon><line x1="9" y1="3" x2="9" y2="18"></line><line x1="15" y1="6" x2="15" y2="21"></line></svg>
+                            Buka Google Maps
+                        </a>
+                    </div>
+
+                    <!-- Resepsi Pernikahan -->
+                    <div class="acara-card reveal-right">
+                        <div class="acara-icon-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="gold-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3 class="acara-title">Resepsi Pernikahan</h3>
+                        <div class="acara-divider"></div>
+                        <div class="acara-detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="item-icon"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                            <p class="acara-text"><strong>Minggu, 18 Oktober 2026</strong></p>
+                        </div>
+                        <div class="acara-detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="item-icon"><circle cx="12" cy="12" r="10"></circle><polyline points="12,6 12,12 16,14"></polyline></svg>
+                            <p class="acara-text">Pukul 11.00 - 16.00 WIB</p>
+                        </div>
+                        <div class="acara-detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="item-icon"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <p class="acara-text">
+                                <strong>Balai Samudra Kelapa Gading</strong><br>
+                                Jl. Boulevard Barat Raya No.1, Kelapa Gading Barat, Jakarta Utara
+                            </p>
+                        </div>
+                        <a href="https://maps.app.goo.gl/FkXb5N2Pq36T8dKz9" target="_blank" rel="noopener noreferrer" class="btn-maps">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon><line x1="9" y1="3" x2="9" y2="18"></line><line x1="15" y1="6" x2="15" y2="21"></line></svg>
+                            Buka Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeri Foto Section -->
+        <section id="galeri" class="galeri-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="subtitle">Momen Indah Kami</span>
+                    <h2 class="section-title">Galeri Pernikahan</h2>
+                    <p class="intro-desc">Sekilas gambaran cinta dan kebahagiaan yang kami abadikan dalam bidikan kamera.</p>
+                </div>
+
+                <div class="galeri-grid reveal">
+                    <!-- Foto 1 -->
+                    <div class="galeri-item" data-index="0">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Momen Galeri 1" class="galeri-img">
+                        <div class="galeri-overlay">
+                            <span class="overlay-icon">❤</span>
+                        </div>
+                    </div>
+                    <!-- Foto 2 -->
+                    <div class="galeri-item" data-index="1">
+                        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80" alt="Momen Galeri 2" class="galeri-img">
+                        <div class="galeri-overlay">
+                            <span class="overlay-icon">❤</span>
+                        </div>
+                    </div>
+                    <!-- Foto 3 -->
+                    <div class="galeri-item" data-index="2">
+                        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80" alt="Momen Galeri 3" class="galeri-img">
+                        <div class="galeri-overlay">
+                            <span class="overlay-icon">❤</span>
+                        </div>
+                    </div>
+                    <!-- Foto 4 -->
+                    <div class="galeri-item" data-index="3">
+                        <img src="https://images.unsplash.com/photo-1519225495810-7512c696505a?auto=format&fit=crop&w=800&q=80" alt="Momen Galeri 4" class="galeri-img">
+                        <div class="galeri-overlay">
+                            <span class="overlay-icon">❤</span>
+                        </div>
+                    </div>
+                    <!-- Foto 5 -->
+                    <div class="galeri-item" data-index="4">
+                        <img src="https://images.unsplash.com/photo-1502472545835-045c4aa331e8?auto=format&fit=crop&w=800&q=80" alt="Momen Galeri 5" class="galeri-img">
+                        <div class="galeri-overlay">
+                            <span class="overlay-icon">❤</span>
+                        </div>
+                    </div>
+                    <!-- Foto 6 -->
+                    <div class="galeri-item" data-index="5">
+                        <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=800&q=80" alt="Momen Galeri 6" class="galeri-img">
+                        <div class="galeri-overlay">
+                            <span class="overlay-icon">❤</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal (Murni JS) -->
+        <div id="lightbox-modal" class="lightbox-modal">
+            <span class="lightbox-close">&times;</span>
+            <button class="lightbox-prev" aria-label="Foto Sebelumnya">&#10094;</button>
+            <div class="lightbox-content-wrapper">
+                <img id="lightbox-img" class="lightbox-img" src="" alt="Lightbox View">
+                <div id="lightbox-caption" class="lightbox-caption"></div>
+            </div>
+            <button class="lightbox-next" aria-label="Foto Selanjutnya">&#10095;</button>
+        </div>
+
+        <!-- Love Story / Timeline Section -->
+        <section id="cerita" class="cerita-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="subtitle">Bagaimana Kami Bertemu</span>
+                    <h2 class="section-title">Kisah Cinta Kami</h2>
+                    <p class="intro-desc">Tuhan merajut takdir kami dengan cara-Nya yang indah. Inilah catatan kecil perjalanan kami.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Event 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">September 2020</div>
+                        <div class="timeline-content">
+                            <div class="timeline-img-holder">
+                                <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=400&q=80" alt="Pertemuan Pertama">
+                            </div>
+                            <h3 class="timeline-title">Pertemuan Pertama</h3>
+                            <p>Takdir mempertemukan kami di gerbang perpustakaan kampus. Buku-buku yang tak sengaja terjatuh mengawali percakapan canggung pertama kami yang akhirnya berlanjut menjadi saling sapa di koridor.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Maret 2022</div>
+                        <div class="timeline-content">
+                            <div class="timeline-img-holder">
+                                <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=400&q=80" alt="Komitmen Bersama">
+                            </div>
+                            <h3 class="timeline-title">Awal Hubungan</h3>
+                            <p>Setelah sekian lama berdiskusi, berbagi hobi, dan memahami kepribadian masing-masing, kami menyadari kecocokan visi hidup kami. Di sebuah kedai kopi kecil, kami berjanji untuk menjalin hubungan yang mengarah pada masa depan.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Desember 2025</div>
+                        <div class="timeline-content">
+                            <div class="timeline-img-holder">
+                                <img src="https://images.unsplash.com/photo-1529636798458-92182e65f133?auto=format&fit=crop&w=400&q=80" alt="Lamaran">
+                            </div>
+                            <h3 class="timeline-title">Hari Lamaran (Engagement)</h3>
+                            <p>Dengan restu kedua belah pihak keluarga besar, kami mengikat janji suci kami secara resmi. Cincin yang tersemat di jari manis menjadi pengikat komitmen kuat untuk melangkah bersama ke jenjang pernikahan.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 4 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Oktober 2026</div>
+                        <div class="timeline-content">
+                            <div class="timeline-img-holder">
+                                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=400&q=80" alt="Pernikahan">
+                            </div>
+                            <h3 class="timeline-title">Pernikahan Suci</h3>
+                            <p>Minggu ini adalah langkah pembuka ibadah terpanjang kami. Disaksikan keluarga, kerabat, dan sahabat dekat, kami berikrar janji suci di hadapan Allah SWT sebagai pasangan suami istri yang sah.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP & Ucapan Section -->
+        <section id="rsvp" class="rsvp-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="subtitle">Konfirmasi Kehadiran</span>
+                    <h2 class="section-title">RSVP & Ucapan</h2>
+                    <p class="intro-desc">Silakan konfirmasi kehadiran Anda terlebih dahulu untuk kenyamanan penyelenggaraan acara kami.</p>
+                </div>
+
+                <div class="rsvp-grid">
+                    <!-- Form RSVP -->
+                    <div class="rsvp-form-card reveal-left">
+                        <h3 class="card-subtitle">Formulir Konfirmasi</h3>
+                        <form id="form-rsvp" class="form-rsvp">
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text" id="name" name="name" required placeholder="Masukkan Nama Lengkap Anda">
+                            </div>
+                            <div class="form-group">
+                                <label for="attendance">Konfirmasi Kehadiran</label>
+                                <div class="custom-select-wrapper">
+                                    <select id="attendance" name="attendance" required>
+                                        <option value="" disabled selected>-- Pilih Kehadiran --</option>
+                                        <option value="hadir">Ya, Saya Akan Hadir</option>
+                                        <option value="tidak_hadir">Maaf, Saya Tidak Bisa Hadir</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Pesan & Doa Restu</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Tuliskan ucapan selamat atau doa restu Anda untuk kami..."></textarea>
+                            </div>
+                            <button type="submit" id="btn-submit-rsvp" class="btn-submit-rsvp">
+                                Kirim Konfirmasi
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Ucapan List -->
+                    <div class="ucapan-card reveal-right">
+                        <h3 class="card-subtitle">Ucapan & Doa (<span id="ucapan-count">0</span>)</h3>
+                        <div id="ucapan-list" class="ucapan-list">
+                            <!-- Dinamis via Javascript -->
+                            <div class="no-message">Belum ada ucapan. Jadilah yang pertama memberikan doa restu!</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="main-footer">
+            <div class="container reveal">
+                <h2 class="footer-title">Rian & Sarah</h2>
+                <p class="footer-thank">Terima kasih atas doa restu Anda.</p>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">&copy; 2026 Rian & Sarah Wedding. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <!-- Floating Navigation Bar -->
+        <nav id="floating-nav" class="floating-nav">
+            <a href="#home" class="nav-item active" data-tooltip="Beranda">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                <span class="nav-text">Beranda</span>
+            </a>
+            <a href="#mempelai" class="nav-item" data-tooltip="Mempelai">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                <span class="nav-text">Mempelai</span>
+            </a>
+            <a href="#acara" class="nav-item" data-tooltip="Acara">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                <span class="nav-text">Acara</span>
+            </a>
+            <a href="#galeri" class="nav-item" data-tooltip="Galeri">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                <span class="nav-text">Galeri</span>
+            </a>
+            <a href="#cerita" class="nav-item" data-tooltip="Cerita">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12,6 12,12 16,14"></polyline></svg>
+                <span class="nav-text">Cerita</span>
+            </a>
+            <a href="#rsvp" class="nav-item" data-tooltip="RSVP">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                <span class="nav-text">RSVP</span>
+            </a>
+        </nav>
+
+    </main>
+
+    <!-- JavaScript code source -->
+    <script src="script.js"></script>
+</body>
+</html>
